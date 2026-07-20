@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Oliver O. De Guzman — Credit &amp; Financial Risk Professional</title>
+<meta name="description" content="Oliver O. De Guzman, MBA — Credit Analyst, Credit Risk Review Officer, and Internal Auditor with 20+ years in banking and financial services.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,500;9..144,600;9..144,700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink: #142B2C;
+    --paper: #FBF5E9;
+    --paper-2: #F3ECDB;
+    --gold: #E3A23A;
+    --coral: #E1553C;
+    --sage: #4C7A6E;
+    --charcoal: #241F1C;
+    --line: rgba(20,43,44,0.16);
+    --max: 920px;
+  }
+
+  *{ box-sizing: border-box; }
+  html{ scroll-behavior: smooth; }
+
+  body{
+    margin:0;
+    background: var(--paper);
+    color: var(--charcoal);
+    font-family: 'IBM Plex Sans', sans-serif;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  @media (prefers-reduced-motion: reduce){
+    *{ animation: none !important; transition: none !important; }
+  }
+
+  h1,h2,h3{
+    font-family: 'Fraunces', serif;
+    color: var(--ink);
+    margin: 0;
+  }
+
+  a{ color: var(--coral); }
+
+  .wrap{ max-width: var(--max); margin: 0 auto; padding: 0 28px; }
+
+  /* ---------- Header / Ledger head ---------- */
+  header.masthead{
+    background: var(--ink);
+    color: var(--paper);
+    padding: 64px 0 40px;
+    position: relative;
+    overflow: hidden;
+  }
+  header.masthead::after{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:
+      repeating-linear-gradient(180deg, transparent, transparent 27px, rgba(251,245,233,0.035) 28px);
+    pointer-events:none;
+  }
+  .eyebrow{
+    font-family: 'IBM Plex Mono', monospace;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    font-size: 12px;
+    color: var(--gold);
+    margin-bottom: 18px;
+    display:flex;
+    align-items:center;
+    gap: 10px;
+  }
+  .eyebrow::before{
+    content:"";
+    width: 22px;
+    height: 1px;
+    background: var(--gold);
+    display:inline-block;
+  }
+  .masthead h1{
+    color: var(--paper);
+    font-size: clamp(38px, 6vw, 62px);
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    line-height: 1.05;
+  }
+  .masthead .role{
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    font-weight: 400;
+    color: var(--paper-2);
+    font-size: clamp(17px, 2.4vw, 21px);
+    margin-top: 14px;
+    max-width: 560px;
+  }
+
+  .contact-strip{
+    margin-top: 34px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 0;
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 13px;
+    border-top: 1px solid rgba(251,245,233,0.18);
+    padding-top: 20px;
+  }
+  .contact-strip a{ color: var(--paper); text-decoration: none; border-bottom: 1px dotted rgba(251,245,233,0.4); }
+  .contact-strip a:hover{ color: var(--gold); border-color: var(--gold); }
+  .contact-strip span.sep{ color: rgba(251,245,233,0.3); margin: 0 14px; }
+
+  /* ---------- At-a-glance ledger stats ---------- */
+  .statline{
+    background: var(--paper-2);
+    border-bottom: 1px solid var(--line);
+  }
+  .statline .wrap{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0;
+  }
+  .stat{
+    padding: 26px 20px;
+    text-align: center;
+    border-right: 1px solid var(--line);
+  }
+  .stat:last-child{ border-right: none; }
+  .stat .num{
+    font-family: 'Fraunces', serif;
+    font-weight: 600;
+    font-size: clamp(28px, 4vw, 40px);
+    color: var(--coral);
+    line-height:1;
+  }
+  .stat .label{
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--sage);
+    margin-top: 8px;
+    display:block;
+  }
+
+  @media (max-width: 640px){
+    .statline .wrap{ grid-template-columns: 1fr; }
+    .stat{ border-right: none; border-bottom: 1px solid var(--line); }
+    .stat:last-child{ border-bottom: none; }
+  }
+
+  /* ---------- Sections generic ---------- */
+  section{ padding: 64px 0; }
+  section.alt{ background: var(--paper-2); }
+
+  .sec-head{
+    display:flex;
+    align-items: baseline;
+    gap: 16px;
+    margin-bottom: 34px;
+  }
+  .sec-num{
+    font-family: 'IBM Plex Mono', monospace;
+    color: var(--gold);
+    font-size: 13px;
+    letter-spacing: 0.05em;
+  }
+  .sec-head h2{
+    font-size: clamp(24px, 3.4vw, 32px);
+    font-weight: 600;
+  }
+  .sec-rule{
+    flex:1;
+    height:1px;
+    background: var(--line);
+  }
+
+  .summary p{
+    font-size: 17px;
+    max-width: 66ch;
+    color: var(--charcoal);
+  }
+  .summary p.lead{
+    font-family:'Fraunces', serif;
+    font-size: clamp(19px, 2.6vw, 23px);
+    font-weight: 500;
+    color: var(--ink);
+    max-width: 60ch;
+    margin-bottom: 18px;
+  }
+
+  /* ---------- Experience ledger ---------- */
+  .ledger{ border-top: 1px solid var(--line); }
+  .entry{
+    display:grid;
+    grid-template-columns: 1fr auto;
+    gap: 4px 24px;
+    padding: 24px 0;
+    border-bottom: 1px solid var(--line);
+    align-items: start;
+  }
+  .entry .role{
+    font-family:'Fraunces', serif;
+    font-weight: 600;
+    font-size: 19px;
+    color: var(--ink);
+  }
+  .entry .org{
+    font-size: 14px;
+    color: var(--sage);
+    font-weight: 500;
+    margin-top: 2px;
+  }
+  .entry .dates{
+    font-family:'IBM Plex Mono', monospace;
+    font-size: 13px;
+    color: var(--coral);
+    white-space: nowrap;
+    text-align:right;
+    padding-top: 4px;
+  }
+  .entry .desc{
+    grid-column: 1 / -1;
+    font-size: 15px;
+    color: var(--charcoal);
+    margin-top: 10px;
+    max-width: 70ch;
+  }
+  .entry .desc ul{ margin: 6px 0 0; padding-left: 18px; }
+  .entry .desc li{ margin-bottom: 4px; }
+
+  .tenure-bar{
+    grid-column: 1 / -1;
+    height: 6px;
+    background: var(--line);
+    border-radius: 3px;
+    overflow: hidden;
+    margin-top: 10px;
+  }
+  .tenure-bar > span{
+    display:block;
+    height:100%;
+    background: linear-gradient(90deg, var(--gold), var(--coral));
+    border-radius: 3px;
+  }
+
+  /* ---------- Education ---------- */
+  .edu-grid{
+    display:grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+  }
+  @media (max-width: 640px){ .edu-grid{ grid-template-columns: 1fr; } }
+  .edu-card{
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-left: 4px solid var(--sage);
+    padding: 22px 24px;
+  }
+  .edu-card h3{ font-size: 18px; font-weight:600; }
+  .edu-card .school{ color: var(--coral); font-size: 14px; margin-top: 6px; font-weight: 500; }
+  .edu-card .yrs{ font-family:'IBM Plex Mono', monospace; font-size: 12px; color: var(--sage); margin-top: 4px; }
+
+  /* ---------- Skills ---------- */
+  .skill-group{ margin-bottom: 26px; }
+  .skill-group h3{
+    font-family:'IBM Plex Mono', monospace;
+    font-size: 12px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--sage);
+    font-weight: 500;
+    margin-bottom: 12px;
+  }
+  .chips{ display:flex; flex-wrap:wrap; gap: 8px; }
+  .chip{
+    background: var(--paper);
+    border: 1px solid var(--line);
+    color: var(--ink);
+    padding: 7px 14px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 500;
+  }
+
+  /* ---------- Certifications ---------- */
+  .cert-list{ display:flex; flex-direction:column; gap:0; }
+  .cert{
+    display:grid;
+    grid-template-columns: 110px 1fr;
+    gap: 18px;
+    padding: 16px 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .cert:first-child{ border-top: 1px solid var(--line); }
+  .cert .when{
+    font-family:'IBM Plex Mono', monospace;
+    font-size: 12px;
+    color: var(--coral);
+  }
+  .cert .what{ font-weight: 600; color: var(--ink); font-size: 15px; }
+  .cert .who{ font-size: 13px; color: var(--sage); margin-top: 2px; }
+  .cert.recent .what::after{
+    content: "recent";
+    font-family:'IBM Plex Mono', monospace;
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    background: var(--gold);
+    color: var(--ink);
+    padding: 2px 8px;
+    border-radius: 999px;
+    margin-left: 10px;
+    vertical-align: middle;
+  }
+  @media (max-width: 560px){
+    .cert{ grid-template-columns: 1fr; gap: 4px; }
+  }
+
+  /* ---------- Footer ---------- */
+  footer{
+    background: var(--ink);
+    color: var(--paper-2);
+    padding: 56px 0 40px;
+    text-align:center;
+  }
+  footer h2{
+    color: var(--paper);
+    font-size: clamp(24px, 4vw, 34px);
+    font-weight: 600;
+  }
+  footer p{ color: var(--paper-2); max-width: 50ch; margin: 14px auto 26px; }
+  .cta-row{ display:flex; gap: 14px; justify-content:center; flex-wrap:wrap; }
+  .btn{
+    display:inline-block;
+    padding: 13px 26px;
+    border-radius: 6px;
+    font-family:'IBM Plex Mono', monospace;
+    font-size: 13px;
+    text-decoration:none;
+    letter-spacing: 0.02em;
+  }
+  .btn.primary{ background: var(--gold); color: var(--ink); font-weight: 600; }
+  .btn.ghost{ border: 1px solid rgba(251,245,233,0.4); color: var(--paper); }
+  .btn.primary:hover{ background: var(--coral); color: var(--paper); }
+  .btn.ghost:hover{ border-color: var(--gold); color: var(--gold); }
+
+  .fine{
+    margin-top: 40px;
+    font-family:'IBM Plex Mono', monospace;
+    font-size: 11px;
+    color: rgba(251,245,233,0.4);
+  }
+
+  ::selection{ background: var(--gold); color: var(--ink); }
+
+  a:focus-visible, .btn:focus-visible{
+    outline: 2px solid var(--gold);
+    outline-offset: 3px;
+  }
+</style>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wrap">
+    <div class="eyebrow">Statement of Professional Record</div>
+    <h1>Oliver O.<br>De Guzman</h1>
+    <p class="role">Credit &amp; Financial Risk Professional — twenty‑plus years validating creditworthiness, reviewing portfolio quality, and keeping lending decisions honest.</p>
+    <div class="contact-strip">
+      <a href="mailto:odgtal2023@gmail.com">odgtal2023@gmail.com</a>
+      <span class="sep">/</span>
+      <a href="tel:+639998207083">+63 999 820 7083</a>
+      <span class="sep">/</span>
+      <span>Valenzuela, Philippines</span>
+    </div>
+  </div>
+</header>
+
+<div class="statline">
+  <div class="wrap">
+    <div class="stat">
+      <div class="num">22+</div>
+      <span class="label">Years in Banking &amp; Finance</span>
+    </div>
+    <div class="stat">
+      <div class="num">6</div>
+      <span class="label">Financial Institutions</span>
+    </div>
+    <div class="stat">
+      <div class="num">MBA</div>
+      <span class="label">De La Salle University</span>
+    </div>
+  </div>
+</div>
+
+<section id="summary">
+  <div class="wrap summary">
+    <div class="sec-head">
+      <span class="sec-num">01</span>
+      <h2>Professional Summary</h2>
+      <span class="sec-rule"></span>
+    </div>
+    <p class="lead">A results-driven credit and financial risk professional built on two decades of reading balance sheets for the truth they hold.</p>
+    <p>Oliver has spent his career evaluating creditworthiness through rigorous assessment of financial statements, with a track record of sound lending recommendations and improved credit process management. He has held key roles as Credit Analyst, Credit Risk Review Officer, and Internal Auditor at Union Bank of the Philippines and Philippine Savings Bank, building deep expertise in portfolio quality assessment, risk rating validation, and regulatory compliance.</p>
+    <p>He holds an MBA from De La Salle University and a BBA from the University of the Philippines, and has carried that expertise into the classroom as a college professor teaching Financial Management, Banking and Finance, Strategic Management, and Securities Analysis. More recently, he has added AI-powered productivity tools to his working repertoire — pairing two decades of analytical judgment with the newest tools for data-driven decision-making.</p>
+  </div>
+</section>
+
+<section class="alt" id="experience">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-num">02</span>
+      <h2>Experience</h2>
+      <span class="sec-rule"></span>
+    </div>
+
+    <div class="ledger">
+
+      <div class="entry">
+        <div>
+          <div class="role">College Professor / Lecturer</div>
+          <div class="org">Pamantasan ng Lungsod ng Valenzuela</div>
+        </div>
+        <div class="dates">2004 — Present</div>
+        <div class="desc">Part-time instructor carrying a 24–27 unit load, teaching basic accounting, partnership &amp; corporation accounting, financial management, banking and finance, strategic management, management accounting, management information systems, and securities analysis. Runs coursework through Canvas LMS and MS Teams.</div>
+        <div class="tenure-bar"><span style="width:100%"></span></div>
+      </div>
+
+      <div class="entry">
+        <div>
+          <div class="role">Internal Auditor</div>
+          <div class="org">Union Bank of the Philippines</div>
+        </div>
+        <div class="dates">2020 — 2023</div>
+        <div class="desc">Conducted internal audit functions and branch audits across the bank in line with bank manuals and policy.</div>
+        <div class="tenure-bar"><span style="width:14%"></span></div>
+      </div>
+
+      <div class="entry">
+        <div>
+          <div class="role">Credit Risk Review Officer</div>
+          <div class="org">Union Bank of the Philippines</div>
+        </div>
+        <div class="dates">2013 — 2020</div>
+        <div class="desc">
+          <ul>
+            <li>Evaluated the status of credit accounts from the Commercial Banking lending group, assessing portfolio quality, validating risk ratings, and checking compliance with credit policy.</li>
+            <li>Prepared Credit Risk Review Reports and recommended action plans to strengthen credit process management.</li>
+          </ul>
+        </div>
+        <div class="tenure-bar"><span style="width:32%"></span></div>
+      </div>
+
+      <div class="entry">
+        <div>
+          <div class="role">Risk Control Officer</div>
+          <div class="org">The Real Bank (a Thrift Bank Inc.)</div>
+        </div>
+        <div class="dates">2009 — 2013</div>
+        <div class="desc">Developed the bank's risk management systems, policies, procedures, and reports, working across IT, data administration, compliance, and business teams to keep the bank's policies aligned with external requirements.</div>
+        <div class="tenure-bar"><span style="width:18%"></span></div>
+      </div>
+
+      <div class="entry">
+        <div>
+          <div class="role">Risk Control Officer</div>
+          <div class="org">Asiatrust Development Bank</div>
+        </div>
+        <div class="dates">2008 — 2009</div>
+        <div class="desc">
+          <ul>
+            <li>Performed post-credit review of loan accounts for documentary compliance and proper monitoring.</li>
+            <li>Produced Market Risk, VaR, stress-testing, and back-testing reports, running Value-at-Risk and stress-test calculations on Bloomberg.</li>
+          </ul>
+        </div>
+        <div class="tenure-bar"><span style="width:5%"></span></div>
+      </div>
+
+      <div class="entry">
+        <div>
+          <div class="role">Credit Analyst</div>
+          <div class="org">Caltex Philippines Inc.</div>
+        </div>
+        <div class="dates">2003</div>
+        <div class="desc">Reviewed and rated credit proposals, analyzed profitability, liquidity, and solvency, and validated financial projections to recommend loan applications for committee approval.</div>
+        <div class="tenure-bar"><span style="width:4%"></span></div>
+      </div>
+
+      <div class="entry">
+        <div>
+          <div class="role">Marketing Assistant, Level V</div>
+          <div class="org">Philippine Savings Bank</div>
+        </div>
+        <div class="dates">2003</div>
+        <div class="desc">Served as acting MIS Officer and Account Officer, evaluating real estate loan applications and collateral, and managing an assigned direct sales portfolio.</div>
+        <div class="tenure-bar"><span style="width:4%"></span></div>
+      </div>
+
+      <div class="entry">
+        <div>
+          <div class="role">Credit Analyst, Level V</div>
+          <div class="org">Philippine Savings Bank</div>
+        </div>
+        <div class="dates">1998 — 2003</div>
+        <div class="desc">Reviewed and rated credit proposals, analyzed profitability, liquidity, and solvency positions, and validated financial projections to identify account strengths and weaknesses ahead of committee review.</div>
+        <div class="tenure-bar"><span style="width:23%"></span></div>
+      </div>
+
+      <div class="entry">
+        <div>
+          <div class="role">Methods Assistant, Level IV</div>
+          <div class="org">Philippine Savings Bank</div>
+        </div>
+        <div class="dates">1997 — 1998</div>
+        <div class="desc">Designed and proposed system revisions, documenting existing procedures through manuals and administrative circulars.</div>
+        <div class="tenure-bar"><span style="width:5%"></span></div>
+      </div>
+
+      <div class="entry">
+        <div>
+          <div class="role">Field Accountant</div>
+          <div class="org">Swift Foods Inc. — Agri Business Division</div>
+        </div>
+        <div class="dates">1997 — 1998</div>
+        <div class="desc">Performed operational audits and general accounting on petty cash, SSS remittance analysis, employee advances, and salesmen's cash remittances.</div>
+        <div class="tenure-bar"><span style="width:5%"></span></div>
+      </div>
+
+      <div class="entry">
+        <div>
+          <div class="role">Junior Auditor</div>
+          <div class="org">Fernandez, Santos &amp; Lopez CPAs</div>
+        </div>
+        <div class="dates">1994 — 1995</div>
+        <div class="desc">Carried out compliance and substantive audit procedures, forming the basis for audit reports.</div>
+        <div class="tenure-bar"><span style="width:5%"></span></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="education">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-num">03</span>
+      <h2>Education</h2>
+      <span class="sec-rule"></span>
+    </div>
+    <div class="edu-grid">
+      <div class="edu-card">
+        <h3>Master in Business Administration</h3>
+        <div class="school">De La Salle University, Graduate School of Business</div>
+        <div class="yrs">2006 – 2008</div>
+      </div>
+      <div class="edu-card">
+        <h3>Bachelor in Business Administration</h3>
+        <div class="school">University of the Philippines – Visayas</div>
+        <div class="yrs">1988 – 1993</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="skills">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-num">04</span>
+      <h2>Skills</h2>
+      <span class="sec-rule"></span>
+    </div>
+
+    <div class="skill-group">
+      <h3>Risk &amp; Finance</h3>
+      <div class="chips">
+        <span class="chip">Internal Auditing</span>
+        <span class="chip">Risk Management</span>
+        <span class="chip">Financial Analysis</span>
+        <span class="chip">Credit Risk Review</span>
+        <span class="chip">Banking &amp; Finance</span>
+        <span class="chip">Bookkeeping</span>
+      </div>
+    </div>
+
+    <div class="skill-group">
+      <h3>Software &amp; Tools</h3>
+      <div class="chips">
+        <span class="chip">MS Excel, Word, PowerPoint, Access, Project</span>
+        <span class="chip">QuickBooks Online</span>
+        <span class="chip">MYOB Accounting</span>
+        <span class="chip">Asana</span>
+        <span class="chip">Trello</span>
+        <span class="chip">Notion</span>
+      </div>
+    </div>
+
+    <div class="skill-group">
+      <h3>Digital, Content &amp; AI</h3>
+      <div class="chips">
+        <span class="chip">Generative AI Applications</span>
+        <span class="chip">AI-Assisted Content Creation</span>
+        <span class="chip">AI Tools &amp; Digital Innovation</span>
+        <span class="chip">Google Workspace</span>
+        <span class="chip">WordPress Management</span>
+        <span class="chip">Canva</span>
+        <span class="chip">Adobe Photoshop</span>
+        <span class="chip">Adobe Premiere</span>
+        <span class="chip">CapCut</span>
+      </div>
+    </div>
+
+    <div class="skill-group">
+      <h3>Business Operations</h3>
+      <div class="chips">
+        <span class="chip">Social Media Management</span>
+        <span class="chip">Digital Marketing</span>
+        <span class="chip">CRM Management</span>
+        <span class="chip">Lead Generation</span>
+        <span class="chip">Project Management</span>
+        <span class="chip">Basic E-Commerce</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="certifications">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-num">05</span>
+      <h2>Certifications, Trainings &amp; Seminars</h2>
+      <span class="sec-rule"></span>
+    </div>
+
+    <div class="cert-list">
+      <div class="cert recent">
+        <div class="when">Apr 2026</div>
+        <div><div class="what">AI Fluency for Educators</div><div class="who">Claude, Anthropic</div></div>
+      </div>
+      <div class="cert recent">
+        <div class="when">Mar 2026</div>
+        <div><div class="what">Data Annotation for Aspiring BPO Professionals</div><div class="who">Massive Open Distance eLearning Course — UPOU</div></div>
+      </div>
+      <div class="cert recent">
+        <div class="when">Jan 2026</div>
+        <div><div class="what">AI Automation Workshop 101 — Introduction to AI Automation &amp; n8n</div><div class="who">AI Automation Agency</div></div>
+      </div>
+      <div class="cert">
+        <div class="when">Nov 2024</div>
+        <div><div class="what">Teaching and Learning with Modern ICT</div><div class="who">University of the Philippines Open University</div></div>
+      </div>
+      <div class="cert">
+        <div class="when">Jul 2024</div>
+        <div><div class="what">Professional Certificate Course in Strategic Management</div><div class="who">London School of Business Administration</div></div>
+      </div>
+      <div class="cert">
+        <div class="when">Jan 2024</div>
+        <div><div class="what">Social Media Growth Strategy, Content Creation, Graphic Design &amp; Hashtag Research</div><div class="who">The Social Armi</div></div>
+      </div>
+      <div class="cert">
+        <div class="when">May 2023</div>
+        <div><div class="what">Virtual Assistant Training</div><div class="who">Freelance Academy</div></div>
+      </div>
+      <div class="cert">
+        <div class="when">Feb 2022</div>
+        <div><div class="what">DeFi — Decentralized Finance, Future of Finance Masterclass</div><div class="who">Udemy, with Henrique Centeiro</div></div>
+      </div>
+      <div class="cert">
+        <div class="when">Aug 2022</div>
+        <div><div class="what">General Virtual Assistant Training Course</div><div class="who">Virtual Skills Training Center — Google Workspace, CRM, WordPress &amp; project management</div></div>
+      </div>
+      <div class="cert">
+        <div class="when">2016</div>
+        <div><div class="what">Bookkeeping Workshop, Utilizing QuickBooks Software</div><div class="who">Online Bookkeeping Learning Purposes</div></div>
+      </div>
+      <div class="cert">
+        <div class="when">—</div>
+        <div><div class="what">QuickBooks Online Advanced Training</div><div class="who">Fundamentals of Bookkeeping, Freelance Academy</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <h2>Let's talk credit, risk, or the next role.</h2>
+    <p>Open to opportunities in credit analysis, risk management, and internal audit — and always glad to talk banking, teaching, or where AI fits into both.</p>
+    <div class="cta-row">
+      <a class="btn primary" href="mailto:odgtal2023@gmail.com">Send an email</a>
+      <a class="btn ghost" href="tel:+639998207083">Call</a>
+    </div>
+    <div class="fine">Valenzuela, Philippines — updated July 2026</div>
+  </div>
+</footer>
+
+</body>
+</html>
